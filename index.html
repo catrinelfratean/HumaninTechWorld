@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Career Check-up</title>
+<meta name="claude:search" content="A free self-assessment that shows how exposed someone's job is to AI, with two scores, a personal report, a 30-day plan and benchmarks from future-of-work research. Available in English, Spanish and Catalan. Abstract geometric illustrations in magenta, black and Earth blue.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="How much of your job will AI do by 2028? Take the free 10-minute check-up and get your personal report.">
+<meta property="og:title" content="AI Career Check-up · HumaninTechWorld">
+<meta property="og:description" content="How much of your job will AI do by 2028? Take the free 10-minute check-up and get your personal report.">
+<meta property="og:type" content="website">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111216);--card:light-dark(#f4f3f6,#1c1d22);--ink:light-dark(#141414,#f1f0f3);--mute:light-dark(#5d5b63,#a3a0aa);--line:light-dark(#dcd9e0,#34333a);--acc:#a63db8;--deep:#1e2c45;--sky:#8fa4c2}
+.space{background:radial-gradient(120% 80% at 15% 0%,#5d7396 0%,transparent 55%),radial-gradient(90% 70% at 90% 100%,#3b4f70 0%,transparent 60%),var(--deep);color:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.read b,.btn{font-family:Montserrat,Inter,sans-serif}
+h1,h2,h3{font-weight:700;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{background:var(--ink);color:var(--bg);border:0;border-radius:4px;padding:14px 26px;min-height:48px;font-weight:600}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>.logo{flex:none}.logo .w{white-space:nowrap}.nav-top a{white-space:nowrap}header.top{gap:12px}@media(max-width:600px){.logo .w{font-size:17px!important}.logo .h{width:20px!important;height:22px!important;font-size:16px!important}.nav-top{gap:12px!important}.nav-top .note{display:none}.nav-top a{font-size:15px}}</style>
+<link rel="alternate" hreflang="en" href="index.html"><link rel="alternate" hreflang="es" href="es/index.html"><link rel="alternate" hreflang="ca" href="ca/index.html">
+<style>.langbar{display:flex;justify-content:flex-end;gap:4px;padding-top:6px;font-size:13px}.langbar a{color:var(--mute);text-decoration:none;padding:8px 8px;min-height:36px;display:inline-flex;align-items:center;border-radius:4px}.langbar a[aria-current]{color:var(--ink);font-weight:600;background:var(--card)}.langbar a:hover{color:var(--acc)}header.top{padding-top:4px!important}@media(max-width:600px){header.top{flex-wrap:wrap}}</style>
+</head>
+<body>
+
+<style>
+header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.nav-top{display:flex;gap:18px;align-items:center}.nav-top a{color:var(--ink);font-weight:500;text-decoration:none;padding:10px 0}.nav-top a:hover{color:var(--acc)}
+.logo{display:inline-flex;flex-direction:column;align-items:flex-end;text-decoration:none;color:var(--ink);font-family:Montserrat,sans-serif;line-height:1}
+.logo .w{font-weight:700;font-size:26px;letter-spacing:-.02em;display:flex;align-items:center}
+.logo .h{background:var(--acc);color:#fff;width:28px;height:30px;display:inline-grid;place-items:center;margin-right:2px;font-size:24px}
+.logo small{font-size:7.5px;font-weight:600;letter-spacing:.04em;margin-top:3px}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+.hero-art{width:100%;height:auto;max-height:420px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;max-width:300px;margin:0 auto -10px}}
+.ico{width:52px;height:52px;margin-bottom:10px;display:block}
+.up-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:center}
+.up-art{width:100%;max-width:280px;justify-self:end}
+@media(max-width:700px){.up-grid{grid-template-columns:1fr}.up-art{order:-1;max-width:200px;justify-self:start}}
+.hero{padding:40px 0 56px}
+.hero h1{font-size:clamp(34px,6vw,56px);max-width:15ch;letter-spacing:-.02em}
+.hero p.lead{font-size:18px;color:var(--mute);max-width:52ch;margin:18px 0 28px}
+.scale{margin:36px 0 30px;position:relative}
+.read{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.read b{font-size:clamp(40px,8vw,72px);font-weight:500;letter-spacing:-.03em;line-height:1}
+.track{height:64px;position:relative;border-top:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 2%) top/100% 14px no-repeat,repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 10%) top/100% 28px no-repeat}
+.ptr{position:absolute;top:-8px;width:4px;height:72px;background:var(--acc);left:62%;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
+.ptr::after{content:"";position:absolute;bottom:-10px;left:-6px;border:8px solid transparent;border-bottom-color:var(--acc);transform:rotate(180deg)}
+.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-top:6px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.price{font-size:15px;color:var(--mute)}
+</style>
+<div class="wrap">
+  <nav class="langbar" aria-label="Language"><a href="index.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="es/index.html" lang="es" hreflang="es" title="Español">ES</a><a href="ca/index.html" lang="ca" hreflang="ca" title="Català">CA</a></nav>
+  <header class="top"><a href="index.html" class="logo" aria-label="HumaninTechWorld"><span class="w"><span class="h">H</span>umaninTechWorld</span></a><nav class="nav-top"><a href="about.html">About</a></nav></header>
+  <section class="hero" id="intro">
+   <div class="hero-grid">
+   <div>
+    <h1>How much of your job will <em>AI</em> do by 2028?</h1>
+    <p class="lead">Ten questions about your role, your tasks and how you use AI today. You get your exposure score, the skills that keep you valuable, and a 30-day plan written for your situation.</p>
+    <div class="cta-row">
+      <button class="btn acc" id="start">Start the check-up</button>
+      <a class="btn ghost" href="https://calendly.com/catrinel_fratean/30min" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Free 20-min discovery call</a>
+    </div>
+   </div>
+   <svg class="hero-art" id="heroArt" viewBox="0 0 420 400" role="img" aria-label="Abstract composition: a magenta square, a blue Earth-like circle and an orbit with a small moving block">
+  <defs>
+   <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="var(--ink)" opacity=".28"/></pattern>
+   <radialGradient id="eg" cx="32%" cy="28%" r="80%"><stop offset="0" stop-color="#8fa4c2"/><stop offset=".55" stop-color="#3a4f72"/><stop offset="1" stop-color="#1e2c45"/></radialGradient>
+   <clipPath id="ec"><circle cx="250" cy="205" r="125"/></clipPath>
+  </defs>
+  <rect x="10" y="10" width="290" height="260" fill="url(#dots)"/>
+  <rect x="58" y="150" width="150" height="150" fill="var(--acc)"/>
+  <circle cx="250" cy="205" r="125" fill="url(#eg)"/>
+  <g clip-path="url(#ec)" fill="#fff" opacity=".28"><ellipse cx="200" cy="150" rx="90" ry="14"/><ellipse cx="300" cy="210" rx="70" ry="10"/><ellipse cx="230" cy="270" rx="100" ry="12"/></g>
+  <path d="M56 100 a40 40 0 0 1 80 0 Z" fill="var(--ink)"/>
+  <circle cx="370" cy="345" r="20" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <g transform="rotate(-18 250 205)">
+   <path id="orb" d="M60 205 a190 58 0 1 0 380 0 a190 58 0 1 0 -380 0" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+   <rect x="-8" y="-8" width="16" height="16" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"><animateMotion dur="16s" repeatCount="indefinite" rotate="auto"><mpath href="#orb"/></animateMotion></rect>
+  </g>
+</svg>
+   </div>
+    <div class="scale" aria-hidden="true">
+      <div class="read"><span class="note">AI exposure of a typical office role</span><b id="demoVal">62</b></div>
+      <div class="track"><div class="ptr" id="demoPtr"></div></div>
+      <div class="ends"><span>Mostly human</span><span>Mostly automatable</span></div>
+    </div>
+  </section>
+</div>
+
+<style>
+.how{padding:56px 0}
+.how h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.steps div{border-top:3px solid var(--acc);padding-top:14px}
+.steps h3{font-size:20px;margin-bottom:6px}
+.steps p{margin:0;opacity:.8}
+.free{margin:28px 0 0;font-family:Montserrat,system-ui,sans-serif;font-weight:600;font-size:18px}
+</style>
+<section class="how space">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="steps">
+      <div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><circle cx="22" cy="28" r="16" fill="#8fa4c2"/><rect x="26" y="10" width="18" height="18" fill="var(--acc)"/></svg><h3>Exposure score</h3><p>Which of your tasks AI can already do, and which it can't touch.</p></div>
+      <div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path d="M8 44 a18 18 0 0 1 36 0 Z" fill="#fff"/><circle cx="38" cy="14" r="7" fill="var(--acc)"/></svg><h3>Readiness score</h3><p>How well your current habits and workplace set you up for the shift.</p></div>
+      <div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><circle cx="14" cy="26" r="8" fill="#fff"/><circle cx="26" cy="26" r="8" fill="#8fa4c2"/><rect x="32" y="18" width="16" height="16" fill="var(--acc)"/></svg><h3>Three skills to build</h3><p>Picked for your role and goal, not a generic list.</p></div>
+      <div><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path d="M8 40 H44" stroke="#fff" stroke-width="2"/><rect x="8" y="30" width="8" height="10" fill="#fff"/><rect x="18" y="24" width="8" height="16" fill="#fff"/><rect x="28" y="18" width="8" height="22" fill="#8fa4c2"/><circle cx="42" cy="12" r="6" fill="var(--acc)"/></svg><h3>A 30-day plan</h3><p>Four weeks of small actions sized to the hours you actually have.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.research{padding:64px 0}
+.rhead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center;margin-bottom:36px}
+.rhead h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px}
+.rhead p{color:var(--mute);margin:0;max-width:56ch}
+.rart{width:100%;max-width:300px;justify-self:end}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:0 32px}
+.stat{border-top:1px solid var(--line);padding:18px 0 20px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start}
+.stat b{font-family:Montserrat,system-ui,sans-serif;font-size:clamp(34px,5vw,44px);line-height:1;color:var(--acc);grid-row:span 2;min-width:3.2ch}
+.stat span{font-size:16px}
+.stat a{font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:2px}
+.bars{margin:40px 0 0;background:var(--card);border-radius:8px;padding:22px}
+.bars h3{font-size:20px;margin-bottom:4px}
+.bars>p{color:var(--mute);margin:0 0 16px;font-size:14px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 3.5em;gap:10px;align-items:center;margin-bottom:10px;font-size:15px}
+.bar .t{grid-column:1/-1;margin-bottom:-4px}
+.bar .f{height:12px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar .f i{display:block;height:100%;background:var(--deep);border-radius:6px}
+.bar.hi .f i{background:var(--acc)}
+.bar em{font-style:normal;font-weight:600;text-align:right}
+.srcnote{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:700px){.rhead{grid-template-columns:1fr}.rart{order:-1;justify-self:start;max-width:220px}.research{padding:44px 0}}
+body.flow .research{display:none}
+</style>
+<section class="research" id="research">
+  <div class="wrap">
+    <div class="rhead">
+      <div>
+        <h2>What the research says</h2>
+        <p>The check-up is built on the latest future-of-work studies. Your report shows how you compare.</p>
+      </div>
+      <svg class="rart" viewBox="0 0 300 220" role="img" aria-label="Abstract chart: rising bars of squares and circles under an orbit line">
+        <defs><pattern id="rd" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="var(--ink)" opacity=".25"/></pattern></defs>
+        <rect x="0" y="0" width="300" height="200" fill="url(#rd)"/>
+        <rect x="20" y="140" width="40" height="60" fill="var(--deep)"/>
+        <rect x="80" y="110" width="40" height="90" fill="#8fa4c2"/>
+        <rect x="140" y="70" width="40" height="130" fill="var(--deep)"/>
+        <rect x="200" y="30" width="40" height="170" fill="var(--acc)"/>
+        <circle cx="270" cy="40" r="18" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <path d="M10 180 C90 150 160 120 290 20" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+        <rect x="0" y="200" width="300" height="3" fill="var(--ink)"/>
+      </svg>
+    </div>
+    <div class="stats" id="stats"></div>
+    
+  </div>
+</section>
+
+<style>
+.quiz{padding:56px 0;display:none}
+.quiz.on{display:block}
+.prog{height:4px;background:var(--line);margin-bottom:32px}
+.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.qn{font-size:14px;color:var(--mute);margin-bottom:8px}
+.q h2{font-size:clamp(26px,4vw,38px);max-width:24ch;margin-bottom:8px}
+.q .hint{color:var(--mute);margin:0 0 22px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:12px 18px;min-height:48px;text-align:left}
+.opt[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.q input[type=text]{width:100%;max-width:520px;font:inherit;font-size:18px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.nav{display:flex;gap:12px;margin-top:32px}
+.btn:disabled{opacity:.35;cursor:default}
+body.flow #intro,body.flow .how,body.flow .top{display:none}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ .logo .w{font-size:22px}.logo .h{width:24px;height:26px;font-size:20px}.nav-top{gap:14px}
+ .hero{padding:20px 0 40px}
+ .hero p.lead{font-size:17px}
+ .cta-row .btn{width:100%}
+ .scale{margin:32px 0 10px}
+ .how{padding:40px 0}
+ .quiz{padding:24px 0 120px}
+ .q h2{font-size:26px}
+ .opts{flex-direction:column}
+ .opt{width:100%}
+ .nav{position:fixed;left:0;right:0;bottom:0;margin:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:5}
+ .nav .btn{flex:1}
+ .read span{font-size:14px}
+ .res{padding:28px 0}
+ .res h2{font-size:28px}
+ .g .read b{font-size:44px}
+ .gauges{gap:28px;margin-bottom:32px}
+ .rep h3{font-size:21px;margin-top:32px}
+ .first{font-size:17px}
+ .upsell{padding:36px 0}
+ .upsell .btn{width:100%;justify-content:center}
+}
+</style>
+<section class="quiz" id="quiz">
+  <div class="wrap">
+    <div class="prog"><i id="bar"></i></div>
+    <div class="q" id="q"></div>
+    <div class="nav">
+      <button class="btn ghost" id="back">Back</button>
+      <button class="btn" id="next" disabled>Next</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.res{padding:56px 0;display:none}
+.res.on{display:block}
+.res h2{font-size:clamp(30px,5vw,46px);max-width:20ch;margin-bottom:28px}
+.gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px;margin-bottom:44px}
+.g .read b{font-size:56px}
+.g .track{height:44px}
+.g .ptr{height:52px;left:0}
+.ctx{border-top:2px solid var(--ink);padding-top:24px}
+.ctx h3{font-size:22px;margin:0 0 6px}
+.ctx>p{color:var(--mute);margin:0 0 14px}
+.ctx .stat b{font-size:34px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:8px}
+.crow{background:var(--card);border-radius:8px;padding:18px;border-top:3px solid var(--acc)}
+.crow h4{margin:0 0 12px;font-family:Montserrat,system-ui,sans-serif;font-size:17px}
+.cy,.cb{display:grid;grid-template-columns:5.5em 1fr;gap:8px;margin-bottom:8px;font-size:15px}
+.cy span,.cb span{color:var(--mute);font-size:13px;padding-top:2px}
+.cb p{margin:0;color:var(--mute)}
+.cv{margin:10px 0 0;font-weight:600}
+.rsh{margin-top:36px!important}
+.gate a,.ctx a{color:var(--ink);text-decoration-color:var(--acc);text-underline-offset:3px;text-decoration-thickness:2px}
+</style>
+<style>
+.gate{padding:56px 0 64px;display:none}
+.gate.on{display:block}
+.gart{width:140px;height:auto;display:block;margin-bottom:18px}
+.gate h2{font-size:clamp(28px,4.5vw,42px);max-width:20ch;margin-bottom:10px}
+.gate p{color:var(--mute);max-width:52ch;margin:0 0 22px}
+.gate form{display:grid;gap:14px;max-width:520px}
+.gate input[type=email],.code input{width:100%;font:inherit;font-size:18px;padding:14px 16px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.chk{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;font-size:15px;color:var(--mute)}
+.chk input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--acc)}
+.err{color:#c0262d;font-size:14px;min-height:20px}
+.code{display:flex;gap:8px;max-width:420px;width:100%;margin-top:6px}
+.code input{font-size:16px;padding:10px 14px}
+.code .btn{padding:10px 18px;min-height:44px}
+.codelink{background:none;border:0;color:var(--ink);text-decoration:underline;padding:10px 0;font-size:14px}
+@media(max-width:600px){.gate{padding:28px 0 40px}.gate .btn{width:100%}}
+</style>
+<section class="gate" id="gate">
+  <div class="wrap">
+    <svg class="gart" viewBox="0 0 160 110" aria-hidden="true"><rect x="10" y="30" width="90" height="70" fill="var(--acc)"/><path d="M10 30 L55 70 L100 30" fill="none" stroke="#fff" stroke-width="3"/><circle cx="118" cy="38" r="30" fill="var(--deep)"/><circle cx="148" cy="12" r="6" fill="none" stroke="var(--ink)" stroke-width="2"/></svg>
+    <p class="qn">Almost there</p>
+    <h2>Get your free report</h2>
+    <p>Enter your email to see your scores and your full personal report straight away.</p>
+    <form id="gateForm" novalidate>
+      <input type="email" id="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+      <label class="chk"><input type="checkbox" id="optin"><span>Yes, send me occasional updates about HumaninTechWorld events and workshops. You can unsubscribe any time.</span></label>
+      <span class="err" id="emailErr" role="alert"></span>
+      <button class="btn acc" type="submit">See my report</button>
+      <span class="note">We only use your email to follow up on your check-up and, if you tick the box, for updates. We never sell it. See our <a href="legal.html#privacy">privacy policy</a>.</span>
+    </form>
+  </div>
+</section>
+
+<section class="res" id="res">
+  <div class="wrap">
+    <p class="qn" id="whoLine"></p>
+    <h2 id="resTitle">Your scores</h2>
+    <div class="gauges">
+      <div class="g">
+        <div class="read"><span>AI exposure</span><b id="expV">0</b></div>
+        <div class="track"><div class="ptr" id="expP"></div></div>
+        <div class="ends"><span>Mostly human</span><span>Mostly automatable</span></div>
+      </div>
+      <div class="g">
+        <div class="read"><span>Readiness</span><b id="rdyV">0</b></div>
+        <div class="track"><div class="ptr" id="rdyP"></div></div>
+        <div class="ends"><span>Not started</span><span>Ahead of the curve</span></div>
+      </div>
+    </div>
+    <div class="ctx" id="ctx"></div>
+  </div>
+</section>
+
+<style>
+.rep{padding:0 0 64px;display:none}
+.rep.on{display:block}
+.rep h3{font-size:24px;margin:40px 0 14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.item{border-top:1px solid var(--line);padding:12px 0}
+.item b{display:block;font-weight:500}
+.item span{color:var(--mute)}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.week{background:var(--card);border-radius:6px;padding:18px;border-top:3px solid var(--deep)}
+.week h4{margin:0 0 8px;font-weight:500;font-size:18px}
+.week ul{margin:0;padding-left:18px}
+.first{background:var(--acc);color:#fff;border-radius:6px;padding:22px;margin-top:32px;font-size:18px}
+.upsell{padding:48px 0;margin-top:48px}
+.upsell h3{margin:0 0 10px;font-size:clamp(26px,4vw,36px)}
+.upsell p{max-width:56ch;opacity:.8;margin:0 0 22px}
+.upsell .btn{background:var(--acc);color:#fff}
+.status{color:var(--mute);padding:20px 0}
+.rephead{display:flex;gap:18px;align-items:center;border-top:2px solid var(--ink);padding-top:28px;margin-top:40px}
+.rephead svg{width:72px;height:72px;flex:none}
+.rephead h2{font-size:clamp(26px,4vw,36px)}
+.rephead .qn{margin:0 0 4px}
+</style>
+<section class="rep" id="rep">
+  <div class="wrap"><div class="rephead"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="60" cy="60" r="30" fill="var(--deep)"/><path d="M60 16 L68 60 L60 104 L52 60 Z" fill="var(--acc)"/><circle cx="60" cy="60" r="5" fill="#fff"/></svg><div><p class="qn">Your personal report</p><h2>Where you go from here</h2></div></div><div id="repBody"><p class="status" id="status">Writing your report…</p></div></div>
+  <div class="upsell space">
+    <div class="wrap up-grid"><div>
+      <h3>Want help putting the plan into action?</h3>
+      <p>Start with a free 20-minute discovery call with Catrinel. We look at your report together and explore your next moves.</p>
+      <a class="btn" id="book" href="#" style="display:inline-flex;align-items:center;text-decoration:none">Book a free discovery call</a>
+      <p class="note" id="bookNote" style="color:inherit;opacity:.7;margin-top:12px"></p>
+    </div><svg class="up-art" viewBox="0 0 280 200" role="img" aria-label="Abstract shapes: two overlapping circles with a magenta block where they meet">
+  <circle cx="105" cy="105" r="70" fill="#fff"/>
+  <circle cx="175" cy="105" r="70" fill="none" stroke="#fff" stroke-width="3"/>
+  <rect x="124" y="84" width="32" height="42" fill="var(--acc)"/>
+  <circle cx="250" cy="30" r="6" fill="#8fa4c2"/><circle cx="30" cy="180" r="4" fill="#8fa4c2"/>
+</svg></div>
+  </div>
+</section>
+<style>
+.sitefoot{padding:24px 0 36px;font-size:14px;color:var(--mute)}
+.sitefoot .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center}
+.sitefoot a,.sitefoot button{color:inherit;background:none;border:0;font:inherit;text-decoration:underline;cursor:pointer;padding:10px 0;min-height:44px}
+</style>
+<footer class="sitefoot"><div class="wrap"><span>HumaninTechWorld · Barcelona</span><a href="legal.html#notice">Legal notice</a><a href="legal.html#terms">Terms</a><a href="legal.html#privacy">Privacy</a><a href="legal.html#cookies">Cookies</a></div></footer>
+
+<script>
+{
+// Settings: paste your own links here
+const SHEET_WEBHOOK = ""; // Google Apps Script web app URL that saves emails to your Google Sheet
+const BOOK_LINK = "https://calendly.com/catrinel_fratean/30min";  // Calendly link for the free discovery call
+
+const TASKS = [
+  ["Writing and drafting documents",.8],["Reports and data analysis",.75],["Research and summarising",.72],
+  ["Admin, scheduling, email",.85],["Customer support",.7],["Coding",.6],["Visual or UX design",.5],
+  ["Strategy and decisions",.3],["Managing people",.2],["Sales and relationships",.25],
+  ["Teaching or coaching",.3],["Hands-on or physical work",.1]
+];
+const Q = [
+  {k:"role",t:"text",q:"What's your job title?",h:"As you'd write it on LinkedIn."},
+  {k:"ind",q:"Which industry are you in?",o:["Tech / software","E-commerce / retail","Finance / banking","Consulting / agency","Healthcare / pharma","Public sector / education","Other"]},
+  {k:"lvl",q:"How senior are you?",o:["Early career","Mid-level","Senior / lead","Manager of managers","Executive"]},
+  {k:"tasks",t:"multi",q:"Where does most of your week go?",h:"Pick up to four.",o:TASKS.map(x=>x[0])},
+  {k:"rep",q:"How much of your work is repetitive?",o:["Under 20%","20 to 40%","40 to 60%","Over 60%"]},
+  {k:"use",q:"How often do you use AI tools at work?",o:["Never","Occasionally","Weekly","Daily","I build things with it"]},
+  {k:"org",q:"What's your company's stance on AI?",o:["Banned or restricted","No clear policy","Encouraged","Investing heavily"]},
+  {k:"worry",q:"What worries you most?",o:["My role being cut","Falling behind colleagues","Not knowing where to start","Too little time to learn","I'm not worried, I want an edge"]},
+  {k:"goal",q:"What do you want in the next year?",o:["Keep my role and work faster","Get promoted","Move into an AI-related role","Start something of my own"]},
+  {k:"hrs",q:"How many hours a week can you give to learning?",o:["About 1","2 to 3","4 to 6","7 or more"]}
+];
+const A = {}; let i = 0;
+const $ = s => document.getElementById(s);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+try{ if(matchMedia("(prefers-reduced-motion: reduce)").matches) $("heroArt").pauseAnimations(); }catch(e){}
+// hero pointer
+setTimeout(()=>{$("demoPtr").style.left="62%"},50);
+
+function show(id){ document.body.classList.add("flow"); ["quiz","gate","res","rep"].forEach(x=>$(x).classList.toggle("on",x===id)); window.scrollTo(0,0); }
+
+function render(){
+  const q = Q[i];
+  $("bar").style.width = (i/Q.length*100)+"%";
+  let body = `<p class="qn">Question ${i+1} of ${Q.length}</p><h2>${q.q}</h2>${q.h?`<p class="hint">${q.h}</p>`:'<p class="hint"></p>'}`;
+  if(q.t==="text") body += `<input type="text" id="txt" autocomplete="organization-title" placeholder="e.g. Senior Product Manager" value="${esc(A[q.k]||"")}">`;
+  else { const sel = A[q.k]||(q.t==="multi"?[]:null);
+    body += `<div class="opts">${q.o.map(o=>`<button class="opt" aria-pressed="${q.t==="multi"?sel.includes(o):sel===o}">${o}</button>`).join("")}</div>`; }
+  $("q").innerHTML = body;
+  $("back").style.visibility = i? "visible":"hidden";
+  $("next").textContent = i===Q.length-1 ? "See my scores" : "Next";
+  check();
+  if(q.t==="text"){ const t=$("txt"); t.addEventListener("input",()=>{A.role=t.value.trim();check()}); t.addEventListener("keydown",e=>{if(e.key==="Enter"&&!$("next").disabled)next()}); }
+  else $("q").querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{
+    const v=b.textContent;
+    if(q.t==="multi"){ const s=A[q.k]||[]; const j=s.indexOf(v); if(j>=0)s.splice(j,1); else if(s.length<4)s.push(v); A[q.k]=s; }
+    else { A[q.k]=v; }
+    render();
+    if(q.t!=="multi") setTimeout(next,180);
+  }));
+}
+function check(){ const q=Q[i], v=A[q.k]; $("next").disabled = !(q.t==="multi"? v&&v.length : v); }
+function next(){ if(i<Q.length-1){i++;render()} else { $("bar").style.width="100%"; show("gate"); setTimeout(()=>$("email").focus(),300);} }
+$("next").addEventListener("click",next);
+$("back").addEventListener("click",()=>{ if(i){i--;render()} });
+$("start").addEventListener("click",()=>{ show("quiz"); render(); });
+
+
+// Research benchmarks (as published by each source)
+const BENCH = [
+ {k:"wef", n:"39%", t:"of workers' core skills are expected to change between 2025 and 2030", src:"World Economic Forum, Future of Jobs Report 2025", u:"https://www.weforum.org/publications/the-future-of-jobs-report-2025/"},
+ {k:"wef2", n:"78m", t:"more jobs by 2030 worldwide: 170 million created and 92 million displaced", src:"World Economic Forum, Future of Jobs Report 2025", u:"https://www.weforum.org/publications/the-future-of-jobs-report-2025/"},
+ {k:"mck", n:"57%", t:"of US work hours could in theory be automated with today's technology. McKinsey stresses this is not a forecast of job losses", src:"McKinsey Global Institute, Agents, robots, and us, Nov 2025", u:"https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai"},
+ {k:"mck2", n:"70%+", t:"of today's skills are used in both automatable and non-automatable work, so most skills stay useful", src:"McKinsey Global Institute, Nov 2025", u:"https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai"},
+ {k:"mck3", n:"7x", t:"growth in two years in US job postings asking for AI fluency, faster than any other skill", src:"McKinsey Global Institute, Nov 2025", u:"https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai"},
+ {k:"bcg", n:"61%", t:"of workers believe AI agents could do at least half of their job within three years", src:"BCG, AI at Work 2026", u:"https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools"},
+ {k:"bcg2", n:"42%", t:"of frontline regular AI users save a full day or more each week", src:"BCG, AI at Work 2026", u:"https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools"},
+ {k:"ey", n:"5%", t:"of employees use AI in advanced ways that change how they work, though 88% use it", src:"EY, Work Reimagined Survey 2025", u:"https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey"},
+ {k:"pwc", n:"62%", t:"average wage premium for jobs that ask for AI skills", src:"PwC, 2026 Global AI Jobs Barometer", u:"https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html"},
+ {k:"ant", n:"49%", t:"of jobs now see Claude used for at least a quarter of their tasks, up from 36%", src:"Anthropic Economic Index, Jan 2026", u:"https://www.anthropic.com/research/anthropic-economic-index-january-2026-report"},
+ {k:"ant2", n:"57%", t:"of surveyed Claude users say AI has made their skills more valuable", src:"Anthropic Economic Index, Jun 2026", u:"https://www.anthropic.com/research/economic-index-june-2026-report"},
+ {k:"stan", n:"19%", t:"lower employment for 22 to 25 year olds in the most AI-exposed jobs than expected, with no economy-wide displacement", src:"Stanford Digital Economy Lab, Aug 2026", u:"https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"}
+];
+const USE = [
+ ["EY: employees using AI at work",88,"EY 2025"],
+ ["BCG: frontline employees using AI regularly",74,"BCG 2026"],
+ ["EY: employees using AI daily",37,"EY 2025"],
+ ["BCG: workers with AI agents in their workflows",30,"BCG 2026"]
+];
+const statHTML = b => `<div class="stat"><b>${b.n}</b><span>${b.t}.</span><a href="${b.u}" target="_blank" rel="noopener">${b.src}</a></div>`;
+const LANDING = ["wef","mck"];
+$("stats").innerHTML = LANDING.map(k=>statHTML(BENCH.find(b=>b.k===k))).join("");
+const useBars = () => USE.map((u,i)=>`<div class="bar${i===0?" hi":""}"><span class="t">${u[0]}</span><span class="f"><i style="width:${u[1]}%"></i></span><em>${u[1]}%</em></div>`).join("");
+function context(){
+  const B=k=>BENCH.find(b=>b.k===k);
+  const useI=Q[5].o.indexOf(A.use); // 0 never .. 4 build
+  const hrsI=Q[9].o.indexOf(A.hrs);
+  const rows=[
+    {h:"How you use AI", you:A.use,
+     them:"88% of employees use AI at work and 37% use it daily (EY 2025). 74% of frontline employees are regular users (BCG 2026).",
+     v: useI<=1?"Behind most people. This is the quickest gap to close.": useI===2?"In line with the majority.":"Ahead of most people."},
+    {h:"How deep you go", you: useI>=4?"You build things with AI":useI===3?"Daily use":"Basic or occasional use",
+     them:"Only 5% of employees use AI in advanced ways that change how they work (EY 2025).",
+     v: useI>=4?"You're likely in that 5%.": useI===3?"Close. The next step is redesigning a workflow, not just a task.":"Most people are here. Advanced use is where the gains are."},
+    {h:"Your exposure", you:S.exp+" out of 100",
+     them:"57% of US work hours could in theory be automated with today's technology (McKinsey 2025).",
+     v: S.exp>=57?"Above that average, so plan for change sooner.":"Below that average, but parts of your week will still change."},
+    {h:"Your skills", you:(A.hrs==="About 1"?"About an hour":A.hrs+" hours")+" a week for learning",
+     them:"39% of core skills are expected to change between 2025 and 2030 (WEF 2025).",
+     v: hrsI>=2?"Enough time to keep pace with that change.":"Tight. Small, regular steps will matter more than big courses."}
+  ];
+  if(A.lvl==="Early career") rows.push({h:"Your career stage", you:"Early career",
+     them:"Employment for 22 to 25 year olds in the most AI-exposed jobs is about 19% lower than expected (Stanford 2026).",
+     v:"Building AI skills early is your best protection."});
+  if(["Get promoted","Move into an AI-related role"].includes(A.goal)) rows.push({h:"Your goal", you:A.goal,
+     them:"Jobs asking for AI skills pay a 62% premium on average (PwC 2026).",
+     v:"AI skills directly support your goal."});
+  const keys=["wef","mck","mck2","mck3","bcg","bcg2","pwc","ey","ant","ant2","stan","wef2"];
+  $("ctx").innerHTML = `<h3>How you benchmark</h3><p>Your answers next to the latest future-of-work research.</p>
+   <div class="cmp">${rows.map(r=>`<div class="crow"><h4>${esc(r.h)}</h4><div class="cy"><span>You</span><b>${esc(r.you)}</b></div><div class="cb"><span>Research</span><p>${esc(r.them)}</p></div><p class="cv">${esc(r.v)}</p></div>`).join("")}</div>
+   <h3 class="rsh">What the research says</h3>
+   <div class="stats">${keys.map(k=>statHTML(B(k))).join("")}</div>
+   <div class="bars"><h3>AI is now part of the working week</h3><p>Share of workers using AI, from two large surveys</p>${useBars()}</div>
+   <p class="srcnote">Figures are as published by each organisation. Surveys differ in who they asked and how, so compare them with care.</p>`;
+}
+
+function calc(){
+  const w = A.tasks.map(t=>TASKS.find(x=>x[0]===t)[1]);
+  let e = w.reduce((a,b)=>a+b,0)/w.length*100;
+  e += [-8,0,6,12][Q[4].o.indexOf(A.rep)];
+  const u = Q[5].o.indexOf(A.use), o = Q[6].o.indexOf(A.org), h = Q[9].o.indexOf(A.hrs);
+  let r = 15 + u*15 + o*6 + h*5;
+  return { exp: Math.round(Math.max(5,Math.min(95,e))), rdy: Math.round(Math.max(5,Math.min(95,r))) };
+}
+let S;
+function scores(){
+  S = calc();
+  $("bar").style.width="100%";
+  $("whoLine").textContent = `${A.role} · ${A.ind} · ${A.lvl}`;
+  $("resTitle").textContent = S.exp>=60 && S.rdy<50 ? "A lot of your work is exposed, and you have room to catch up"
+    : S.exp>=60 ? "A lot of your work is exposed, but you're already moving"
+    : S.rdy<50 ? "Your core work is fairly safe, but your habits are behind"
+    : "Your work is fairly safe and you're ahead of most people";
+  show("res"); context();
+  setTimeout(()=>{ anim("expV","expP",S.exp); anim("rdyV","rdyP",S.rdy); },400);
+}
+function anim(v,p,n){ $(p).style.left = `calc(${n}% - 2px)`; let c=0; const t=setInterval(()=>{c=Math.min(n,c+2);$(v).textContent=c;if(c>=n)clearInterval(t)},18); }
+
+// email capture
+$("gateForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const em=$("email").value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){ $("emailErr").textContent="Please enter a valid email address."; return; }
+  $("emailErr").textContent="";
+  A.email=em; A.optin=$("optin").checked;
+  scores();
+  $("rep").classList.add("on"); report();
+  saveLead("email_submitted","");
+});
+function saveLead(event,method){
+  if(!SHEET_WEBHOOK) return;
+  const row={event, email:A.email, updates_optin:!!A.optin, role:A.role||"", industry:A.ind||"", seniority:A.lvl||"",
+    goal:A.goal||"", worry:A.worry||"", exposure:S?S.exp:"", readiness:S?S.rdy:"", unlock_method:method||"", time:new Date().toString()};
+  try{ fetch(SHEET_WEBHOOK,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(row)}).catch(()=>{}); }catch(e){}
+}
+
+if(BOOK_LINK){ $("book").href = BOOK_LINK; $("book").target="_blank"; $("book").rel="noopener"; }
+else { $("book").addEventListener("click",e=>{e.preventDefault();$("bookNote").textContent="Booking link not set yet."}); }
+
+function fallback(){
+  const ranked = A.tasks.map(t=>TASKS.find(x=>x[0]===t)).sort((a,b)=>b[1]-a[1]);
+  return {
+    headline: `With ${S.exp} exposure and ${S.rdy} readiness, your next step is to hand AI the repetitive parts of your work and spend the time on judgement.`,
+    exposed: ranked.filter(x=>x[1]>=.5).map(x=>({task:x[0],why:"Current AI tools can already produce a solid first version of this."})),
+    safe: (ranked.filter(x=>x[1]<.5).length ? ranked.filter(x=>x[1]<.5).map(x=>({task:x[0],why:"Depends on trust, context and judgement that AI can't own."})) : [{task:"Deciding what matters",why:"Choosing priorities and trade-offs needs context AI doesn't have."},{task:"Building trust with people",why:"Colleagues and clients rely on you, not on a tool."},{task:"Checking and owning the result",why:"Someone has to be accountable for what AI produces."}]),
+    skills:[{name:"Designing AI workflows",why:"Turning your recurring tasks into repeatable prompts and checks."},{name:"Judgement and review",why:"Becoming the person who knows when AI output is wrong."},{name:"Explaining change",why:"Helping your team adopt new ways of working."}],
+    plan:[{week:"Week 1",focus:"Measure",actions:["List your five most repetitive tasks","Time each one once"]},{week:"Week 2",focus:"Try",actions:["Use an AI assistant on two of them","Keep notes on what it gets wrong"]},{week:"Week 3",focus:"Systemise",actions:["Save your best prompts as templates","Share one with a colleague"]},{week:"Week 4",focus:"Show",actions:["Write up the hours saved","Pitch one bigger use to your manager"]}],
+    first_step:"Write down the one task you'd most like to never do by hand again."
+  };
+}
+
+async function report(){
+  let R = null;
+  try{
+    const sample = await claude.use("sample");
+    if(sample){
+      $("status").textContent = "Writing your report…";
+      const prompt = `You are a pragmatic career coach specialising in how AI changes work. Write a personal report for this person. Be specific to their role and industry, plain English, no hype, no American jargon. Be honest about risk without being alarming.
+
+Answers:
+${Q.map(q=>`- ${q.q} ${Array.isArray(A[q.k])?A[q.k].join(", "):A[q.k]}`).join("\n")}
+Computed AI exposure score: ${S.exp}/100. Readiness score: ${S.rdy}/100.
+
+Research context you may draw on (do not invent other statistics): ${BENCH.map(b=>b.n+" "+b.t+" ("+b.src+")").join("; ")}.
+
+Return only JSON with this shape:
+{"headline": one sentence verdict,
+ "exposed": [{"task": a specific task in their job AI can do now, "why": one sentence}] (3 items),
+ "safe": [{"task": a specific task that stays human, "why": one sentence}] (3 items),
+ "skills": [{"name": skill to build, "why": one sentence tied to their goal}] (3 items),
+ "plan": [{"week": "Week 1", "focus": two or three words, "actions": [two short concrete actions sized to their weekly hours]}] (4 weeks),
+ "first_step": one thing to do today}`;
+      R = await sample.json(prompt);
+    }
+  }catch(e){ R = null; }
+  if(!R || !R.plan) R = fallback();
+  const list = a => (a||[]).map(x=>`<div class="item"><b>${esc(x.task||x.name)}</b><span>${esc(x.why)}</span></div>`).join("");
+  $("repBody").innerHTML = `
+    <h3 style="margin-top:24px">${esc(R.headline)}</h3>
+    <div class="cols">
+      <div><h3>What AI can already do in your job</h3>${list(R.exposed)}</div>
+      <div><h3>What stays yours</h3>${list(R.safe)}</div>
+    </div>
+    <h3>Three skills to build</h3><div class="cols">${list(R.skills)}</div>
+    <h3>Your 30-day plan</h3>
+    <div class="weeks">${(R.plan||[]).map(w=>`<div class="week"><h4>${esc(w.week)} · ${esc(w.focus)}</h4><ul>${(w.actions||[]).map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>`).join("")}</div>
+    <div class="first"><b>Start today:</b> ${esc(R.first_step)}</div>`;
+}
+}
+</script>
+</body>
+</html>
