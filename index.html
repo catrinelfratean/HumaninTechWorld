@@ -71,31 +71,35 @@ header.top{display:flex;justify-content:space-between;align-items:center;padding
     <h1>How much of your job will <em>AI</em> do by 2028?</h1>
     <p class="lead">Ten questions about your role, your tasks and how you use AI today. You get your exposure score, the skills that keep you valuable, and a 30-day plan written for your situation.</p>
     <div class="cta-row">
-      <button class="btn acc" id="start">Start the check-up</button>
+      <button class="btn acc" id="start">Get the report</button>
       <a class="btn ghost" href="https://calendly.com/catrinel_fratean/30min" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Free 20-min discovery call</a>
     </div>
    </div>
-   <svg class="hero-art" id="heroArt" viewBox="0 0 420 400" role="img" aria-label="Abstract composition: a magenta square, a blue Earth-like circle and an orbit with a small moving block">
+   <svg class="hero-art" id="heroArt" viewBox="0 0 420 400" role="img" aria-label="Abstract composition: a magenta square, a blue Earth-like circle and an orbit with a small block">
   <defs>
    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="var(--ink)" opacity=".28"/></pattern>
    <radialGradient id="eg" cx="32%" cy="28%" r="80%"><stop offset="0" stop-color="#8fa4c2"/><stop offset=".55" stop-color="#3a4f72"/><stop offset="1" stop-color="#1e2c45"/></radialGradient>
-   <clipPath id="ec"><circle cx="250" cy="205" r="125"/></clipPath>
+   <clipPath id="ec"><circle cx="215" cy="205" r="138"/></clipPath>
   </defs>
-  <rect x="10" y="10" width="290" height="260" fill="url(#dots)"/>
-  <rect x="58" y="150" width="150" height="150" fill="var(--acc)"/>
-  <circle cx="250" cy="205" r="125" fill="url(#eg)"/>
-  <g clip-path="url(#ec)" fill="#fff" opacity=".28"><ellipse cx="200" cy="150" rx="90" ry="14"/><ellipse cx="300" cy="210" rx="70" ry="10"/><ellipse cx="230" cy="270" rx="100" ry="12"/></g>
-  <path d="M56 100 a40 40 0 0 1 80 0 Z" fill="var(--ink)"/>
-  <circle cx="370" cy="345" r="20" fill="none" stroke="var(--ink)" stroke-width="2"/>
-  <g transform="rotate(-18 250 205)">
-   <path id="orb" d="M60 205 a190 58 0 1 0 380 0 a190 58 0 1 0 -380 0" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
-   <rect x="-8" y="-8" width="16" height="16" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"><animateMotion dur="16s" repeatCount="indefinite" rotate="auto"><mpath href="#orb"/></animateMotion></rect>
+  <rect x="10" y="20" width="250" height="230" fill="url(#dots)"/>
+  <rect x="40" y="214" width="112" height="112" fill="var(--acc)"/>
+  <g transform="rotate(-18 215 205)">
+   <path id="orb" d="M45 205 a170 124 0 1 0 340 0 a170 124 0 1 0 -340 0" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
   </g>
+  <circle cx="215" cy="205" r="138" fill="url(#eg)"/>
+  <g clip-path="url(#ec)" fill="#fff" opacity=".28"><ellipse cx="172" cy="140" rx="100" ry="14"/><ellipse cx="270" cy="208" rx="80" ry="12"/><ellipse cx="196" cy="276" rx="110" ry="13"/></g>
+  <g transform="rotate(-18 215 205)">
+   <path d="M45 205 a170 124 0 0 0 340 0" fill="none" stroke="var(--ink)" stroke-width="2"/>
+   <path d="M45 205 a170 124 0 0 0 340 0" fill="none" stroke="#eef2f8" stroke-width="2" clip-path="url(#ec)"/>
+   <rect x="366" y="154" width="18" height="18" fill="var(--acc)" stroke="var(--bg)" stroke-width="2" transform="rotate(-30 375 163)"/>
+  </g>
+  <path d="M40 82 a34 34 0 0 1 68 0 Z" fill="var(--ink)"/>
+  <circle cx="378" cy="350" r="18" fill="none" stroke="var(--ink)" stroke-width="2"/>
 </svg>
    </div>
     <div class="scale" aria-hidden="true">
-      <div class="read"><span class="note">AI exposure of a typical office role</span><b id="demoVal">62</b></div>
-      <div class="track"><div class="ptr" id="demoPtr"></div></div>
+      <div class="read"><span class="note">AI exposure of a typical office role</span></div>
+      <div class="track"><div class="ptr" id="demoPtr"><em class="tag">62</em></div></div>
       <div class="ends"><span>Mostly human</span><span>Mostly automatable</span></div>
     </div>
   </section>
@@ -104,7 +108,8 @@ header.top{display:flex;justify-content:space-between;align-items:center;padding
 <style>
 .how{padding:56px 0}
 .how h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px}
+@media(max-width:600px){.steps{grid-template-columns:1fr;gap:28px}}
 .steps div{border-top:3px solid var(--acc);padding-top:14px}
 .steps h3{font-size:20px;margin-bottom:6px}
 .steps p{margin:0;opacity:.8}
@@ -229,6 +234,34 @@ body.flow #intro,body.flow .how,body.flow .top{display:none}
 .g .read b{font-size:56px}
 .g .track{height:44px}
 .g .ptr{height:52px;left:0}
+.ptr em.tag{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);font:700 19px/1.2 Montserrat,system-ui,sans-serif;font-style:normal;background:var(--acc);color:#fff;padding:4px 9px;border-radius:4px;white-space:nowrap;top:auto}
+.ptr em.tag small{font-size:11px;opacity:.85;margin-left:1px}
+.ptr em.tag::after{content:"";position:absolute;top:100%;left:50%;margin-left:-5px;border:5px solid transparent;border-top-color:var(--acc)}
+.scale .read{margin-bottom:40px}
+.g .read{margin-bottom:40px!important}
+.g .ptr em.tag{font-size:17px}
+
+.gauges .g .read b{display:flex;align-items:baseline;gap:4px}
+.g .read small{font-size:18px;color:var(--mute);font-weight:500}
+.g .track{position:relative;height:40px}
+.g .ptr{height:48px;left:0;z-index:2}
+.g .ptr em{position:absolute;top:-24px;left:50%;transform:translateX(-50%);font-style:normal;font-size:12px;font-weight:600;background:var(--acc);color:#fff;padding:1px 7px;border-radius:3px;white-space:nowrap}
+.bm{position:absolute;top:-4px;bottom:-14px;left:57%;border-left:2px dashed var(--mute);z-index:1}
+.bm span{position:absolute;top:-20px;left:-9px;font-size:12px;font-weight:600;white-space:nowrap;color:var(--mute)}
+.g .read{margin-bottom:28px}
+.g .read b span{font-size:inherit!important;color:inherit}
+.g .ptr em{z-index:3}
+.bands{display:grid;grid-template-columns:34fr 33fr 33fr;height:8px;margin-top:14px;border-radius:4px;overflow:hidden}
+.bands i:nth-child(1){background:#c9d3e2}.bands i:nth-child(2){background:#8fa4c2}.bands i:nth-child(3){background:#1e2c45}
+:root[data-theme=dark] .bands i:nth-child(3){background:#5d7396}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .bands i:nth-child(3){background:#5d7396}}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:4px}
+.g .bl{display:grid;grid-template-columns:34fr 33fr 33fr;font-size:13px;color:var(--mute);margin-top:2px}
+.g .bl span:nth-child(2){text-align:center}.g .bl span:nth-child(3){text-align:right}
+.g .bl span.on{color:var(--ink);font-weight:600}
+.gexp{margin:10px 0 0;font-size:15px;max-width:44ch}
+.ghow{font-size:13px;color:var(--mute);margin:-20px 0 32px}
+
 .ctx{border-top:2px solid var(--ink);padding-top:24px}
 .ctx h3{font-size:22px;margin:0 0 6px}
 .ctx>p{color:var(--mute);margin:0 0 14px}
@@ -282,16 +315,23 @@ body.flow #intro,body.flow .how,body.flow .top{display:none}
     <h2 id="resTitle">Your scores</h2>
     <div class="gauges">
       <div class="g">
-        <div class="read"><span>AI exposure</span><b id="expV">0</b></div>
-        <div class="track"><div class="ptr" id="expP"></div></div>
-        <div class="ends"><span>Mostly human</span><span>Mostly automatable</span></div>
+        <div class="read"><span>AI exposure</span></div>
+        <div class="track"><div class="bm" aria-hidden="true"><span>57</span></div><div class="ptr" id="expP"><em class="tag">You · <span id="expV">0</span></em></div></div>
+        <div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="axis" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+        <div class="bl" id="expB"><span>Low</span><span>Medium</span><span>High</span></div>
+        <p class="gexp" id="expT"></p>
       </div>
       <div class="g">
-        <div class="read"><span>Readiness</span><b id="rdyV">0</b></div>
-        <div class="track"><div class="ptr" id="rdyP"></div></div>
-        <div class="ends"><span>Not started</span><span>Ahead of the curve</span></div>
+        <div class="read"><span>Readiness</span></div>
+        <div class="track"><div class="ptr" id="rdyP"><em class="tag">You · <span id="rdyV">0</span></em></div></div>
+        <div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="axis" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+        <div class="bl" id="rdyB"><span>Starting</span><span>Building</span><span>Advanced</span></div>
+        <p class="gexp" id="rdyT"></p>
       </div>
     </div>
+    <p class="ghow">Scores run from 0 to 100. The dashed line marks the 57% of work hours McKinsey estimates could in theory be automated today.</p>
     <div class="ctx" id="ctx"></div>
   </div>
 </section>
@@ -428,11 +468,12 @@ const statHTML = b => `<div class="stat"><b>${b.n}</b><span>${b.t}.</span><a hre
 const LANDING = ["wef","mck"];
 $("stats").innerHTML = LANDING.map(k=>statHTML(BENCH.find(b=>b.k===k))).join("");
 const useBars = () => USE.map((u,i)=>`<div class="bar${i===0?" hi":""}"><span class="t">${u[0]}</span><span class="f"><i style="width:${u[1]}%"></i></span><em>${u[1]}%</em></div>`).join("");
+let CMP=[];
 function context(){
   const B=k=>BENCH.find(b=>b.k===k);
   const useI=Q[5].o.indexOf(A.use); // 0 never .. 4 build
   const hrsI=Q[9].o.indexOf(A.hrs);
-  const rows=[
+  const rows=CMP=[
     {h:"How you use AI", you:A.use,
      them:"88% of employees use AI at work and 37% use it daily (EY 2025). 74% of frontline employees are regular users (BCG 2026).",
      v: useI<=1?"Behind most people. This is the quickest gap to close.": useI===2?"In line with the majority.":"Ahead of most people."},
@@ -481,7 +522,10 @@ function scores(){
   show("res"); context();
   setTimeout(()=>{ anim("expV","expP",S.exp); anim("rdyV","rdyP",S.rdy); },400);
 }
-function anim(v,p,n){ $(p).style.left = `calc(${n}% - 2px)`; let c=0; const t=setInterval(()=>{c=Math.min(n,c+2);$(v).textContent=c;if(c>=n)clearInterval(t)},18); }
+function band(n){ return n<34?0:n<67?1:2; }
+const GT={exp:["Low: most of your week relies on judgement, people and context.", "Medium: some of your tasks can already be handed to AI.", "High: many of your tasks can already be done by AI."],rdy:["Starting: you're early in using AI at work.", "Building: you use AI, but not yet in ways that change how you work.", "Advanced: you're well set up to benefit from the shift."]};
+function anim(v,p,n){ const k=v.slice(0,3); $(p).style.left = `calc(${n}% - 2px)`; const tg=$(p).querySelector(".tag"); if(tg) tg.style.transform = n>82?"translateX(-90%)": n<18?"translateX(-10%)":"translateX(-50%)"; let c=0; const t=setInterval(()=>{c=Math.min(n,c+2);$(v).textContent=c;if(c>=n)clearInterval(t)},18);
+  const b=band(n); const bl=$(k+"B"); if(bl) [...bl.children].forEach((x,i)=>x.classList.toggle("on",i===b)); const te=$(k+"T"); if(te) te.textContent=GT[k][b]; }
 
 // email capture
 $("gateForm").addEventListener("submit",e=>{
@@ -491,12 +535,14 @@ $("gateForm").addEventListener("submit",e=>{
   $("emailErr").textContent="";
   A.email=em; A.optin=$("optin").checked;
   scores();
-  $("rep").classList.add("on"); report();
-  saveLead("email_submitted","");
+  $("rep").classList.add("on");
+  report().then(R=>saveLead("email_submitted","",R)).catch(()=>saveLead("email_submitted",""));
 });
-function saveLead(event,method){
+function saveLead(event,method,R){
   if(!SHEET_WEBHOOK) return;
-  const row={event, email:A.email, updates_optin:!!A.optin, role:A.role||"", industry:A.ind||"", seniority:A.lvl||"",
+  const on=(id,n)=>{const e=$(id);return e&&S?e.children[band(n)].textContent:"";};
+  const rep=R?{headline:R.headline,exposed:R.exposed,safe:R.safe,skills:R.skills,plan:R.plan,first_step:R.first_step}:null;
+  const row={lang:document.documentElement.lang, title:$("resTitle").textContent, exp_band:on("expB",S&&S.exp), rdy_band:on("rdyB",S&&S.rdy), compare:CMP, report:rep, event, email:A.email, updates_optin:!!A.optin, role:A.role||"", industry:A.ind||"", seniority:A.lvl||"",
     goal:A.goal||"", worry:A.worry||"", exposure:S?S.exp:"", readiness:S?S.rdy:"", unlock_method:method||"", time:new Date().toString()};
   try{ fetch(SHEET_WEBHOOK,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(row)}).catch(()=>{}); }catch(e){}
 }
@@ -552,6 +598,7 @@ Return only JSON with this shape:
     <h3>Your 30-day plan</h3>
     <div class="weeks">${(R.plan||[]).map(w=>`<div class="week"><h4>${esc(w.week)} · ${esc(w.focus)}</h4><ul>${(w.actions||[]).map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>`).join("")}</div>
     <div class="first"><b>Start today:</b> ${esc(R.first_step)}</div>`;
+  return R;
 }
 }
 </script>
